@@ -6,6 +6,11 @@ license = "MIT"
 repository = "https://github.com/SuperInstance/lau-dynamical-systems"
 description = "Dynamical systems theory: bifurcations, attractors, chaos, and agent behavioral dynamics"
 
+homepage = "https://github.com/SuperInstance/lau-dynamical-systems"
+documentation = "https://docs.rs/lau-dynamical-systems"
+readme = "README.md"
+keywords = ["lau", "dynamical", "systems", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
 nalgebra = { version = "0.33", features = ["serde-serialize"] }
 num-complex = { version = "0.4", features = ["serde"] }
